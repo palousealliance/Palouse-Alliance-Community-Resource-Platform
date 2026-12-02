@@ -1,0 +1,41 @@
+Palouse Alliance Community Resource Platform
+Minutes of Meeting (MoM) - Sprint 6 Client Review
+
+Meeting Details
+Date: November 11, 2026
+Project: Palouse Alliance Community Resource Platform (PAHIFC-WEBMOB)
+Team Number: Team 5
+Attendees:
+  - Allison Rockwell (Client, Palouse Alliance / WSU)
+  - Christine Oakley (Client, Palouse Alliance)
+  - Aryan Puthran (Developer, Database Manager)
+  - Kaeden Peterson (Developer, Testing & CI Lead)
+  - Omar Adil (Developer, Backend/Frontend Integration)
+  - Vijay Deva (Developer, Full Stack & Deployment)
+
+Agenda
+1. Sprint 6 Beta Testing Review & Feedback
+2. Homepage Content & UI Refinements
+3. Custom Domain Migration Planning
+4. Open Discussion and Handover Preparation
+
+Meeting Notes & Feature Review
+1. Beta Testing Progress:
+   - Reviewed initial feedback collected from beta testers using the credentials distributed at the end of Sprint 5.
+   - Confirmed core workflows (browsing events, viewing organizations, and logging in) are functioning smoothly with minimal issues reported.
+2. Client Feedback & Requested Adjustments:
+   - Homepage Mission Text: Clients requested updating the hero section description to clearly mention monthly Alliance meetings, the annual Networking Breakfast, and the spring Family Resource Fair.
+   - Event Posting Flexibility: Discussed disabling physical location as a mandatory requirement in the Post Event flow so organizers can post virtual or flexible community events.
+   - UI Polish: Identified minor formatting issues on empty "My Events" tabs and misleading hover animations on non-clickable cards.
+3. Custom Domain & Search Visibility:
+   - Confirmed readiness to migrate the live Vercel deployment from the staging URL to www.palousealliance.org.
+   - Agreed to update robots.txt and crawler rules once the custom domain goes live so the platform is indexed by search engines.
+
+Housekeeping & Next Sprint Alignment
+- Scope Freeze Confirmation:
+  * Agreed that no major new features will be added during Sprint 6 so the team can focus entirely on beta bug fixes, custom domain configuration, and final handover preparation.
+
+Action Items
+1. Team: Update the homepage hero copy to reflect the Alliance's monthly meetings, Networking Breakfast, and Family Resource Fair.
+2. Team: Remove the mandatory physical location restriction in the Post Event form and fix card animations and empty "My Events" tab formatting.
+3. Team & Client: Coordinate DNS settings to point www.palousealliance.org to the production Vercel deployment and update robots.txt for search indexing.

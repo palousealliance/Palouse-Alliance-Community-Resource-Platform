@@ -1,0 +1,41 @@
+Palouse Alliance Community Resource Platform
+Minutes of Meeting (MoM) - Sprint 6 Final Review & Handover
+
+Meeting Details
+Date: December 2, 2026
+Project: Palouse Alliance Community Resource Platform (PAHIFC-WEBMOB)
+Team Number: Team 5
+Attendees:
+  - Allison Rockwell (Client, Palouse Alliance / WSU)
+  - Christine Oakley (Client, Palouse Alliance)
+  - Aryan Puthran (Developer, Database Manager)
+  - Kaeden Peterson (Developer, Testing & CI Lead)
+  - Omar Adil (Developer, Backend/Frontend Integration)
+  - Vijay Deva (Developer, Full Stack & Deployment)
+
+Agenda
+1. Final Sprint 6 Walkthrough & Live Domain Verification
+2. Completion of Beta Testing & UI Fixes
+3. Documentation & System Handover
+4. Closing Remarks
+
+Meeting Notes & Feature Review
+1. Custom Domain & Searchability Live:
+   - Demonstrated the live production platform running on https://www.palousealliance.org.
+   - Verified that robots.txt and crawler restrictions have been updated so the site is publicly discoverable via search engines.
+2. Final Beta Fixes Verified:
+   - Reviewed the updated homepage hero text detailing the Palouse Alliance's mission, monthly meetings, Networking Breakfast, and spring Family Resource Fair.
+   - Confirmed physical location is now optional when creating an event in the Post Event flow.
+   - Verified fixes for misleading card animations and empty "My Events" tab formatting.
+3. Project Handover & Documentation:
+   - Walked through administrative access, deployment setup (Vercel and GitHub CI/CD pipeline), and handover documentation, including the user manual and final IEEE report.
+   - Clients confirmed satisfaction with the completed platform and approved the final deployment for public community use.
+
+Housekeeping & Final Project Status
+- Project Completion:
+  * All 56 backlog user stories and Sprint 6 polish items are complete.
+  * Full system ownership and operational documentation have been transitioned to the Palouse Alliance team.
+
+Action Items
+1. Client: Begin sharing https://www.palousealliance.org with Palouse Alliance member organizations and community residents.
+2. Team: Finalize Sprint 6 presentation video and submit final course deliverables.
