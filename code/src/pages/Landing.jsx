@@ -18,9 +18,13 @@ const Landing = () => {
             Building a Healthier <br/>
             <span className="accent-text">Palouse Community</span>
           </h1>
-          <p className="page-description">
+          <p className="page-description landing-tagline">
             Your central interagency consortium for health and human service providers 
             across the Palouse region.
+          </p>
+          <p className="landing-supporting-text">
+            The Alliance meets monthly to share organizational resources, hosts an annual
+            Networking Breakfast and coordinates a spring Family Resource Fair.
           </p>
           <div className="landing-actions">
             <button 

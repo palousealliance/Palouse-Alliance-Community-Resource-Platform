@@ -51,6 +51,23 @@
   color: var(--color-primary-700);
 }
 
+.landing-hero-main .landing-tagline {
+  max-width: 660px;
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.landing-supporting-text {
+  max-width: 600px;
+  margin: 1rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
 .landing-actions {
   display: flex;
   gap: 0.85rem;
