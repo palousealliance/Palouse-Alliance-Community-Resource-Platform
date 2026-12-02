@@ -177,7 +177,7 @@ const Organizations = ({ session }) => {
     <div className="organizations-page page-root">
       <main className="page-shell organizations-shell">
         <section className="page-hero organizations-header">
-          <h1 className="page-title">Community Organizations</h1>
+          <h1 className="page-title">Palouse Alliance Member Organizations</h1>
           <p className="page-description">
             Discover local organizations making a difference across the Palouse region.
           </p>
