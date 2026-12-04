@@ -202,22 +202,6 @@ If you encounter any bugs or issues, please document them with:
 - Browser and OS information
 - Relevant error messages or console logs
 
-## Contributing
-
-We welcome contributions to the Palouse Alliance Community Resource Platform! To contribute:
-
-1. Fork it!
-2. Create your feature branch: `git checkout -b my-new-feature`
-3. Commit your changes: `git commit -am 'Add some feature'`
-4. Push to the branch: `git push origin my-new-feature`
-5. Submit a pull request :D
-
-**Before submitting a pull request:**
-- Ensure all tests pass: `npm run test`
-- Run linter: `npm run lint`
-- Update relevant documentation
-- Follow the existing code style and conventions
-
 ## Additional Documentation
 
 - [Sprint Reports](Reports/) - Project sprint documentation and progress reports
